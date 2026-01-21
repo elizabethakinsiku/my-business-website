@@ -1,0 +1,351 @@
+/*THE CSS FOR PROFILE CARD*/
+:root {
+  --primary: #4a4e69;
+  --secondary: #9a8c98;
+  --bg: #3f0f40;
+  --text: #22223b;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/*Profile Card Base Styles*/
+.profile-card {
+  background: #FFF;
+  border-radius: var(--radius);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: transform 0.2s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-3px);
+}
+
+/*Profile Header Section*/
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+}
+
+.avatar-container img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border-style: solid;
+  border-width: 5px;
+  border-color: #3f0f40;
+}
+
+.user-info h2 {
+  font-size: 1.4rem;
+  margin: 0;
+  color:#3f0f40;
+}
+
+.user-info .bio {
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #000000;
+  max-width: 600px;
+}
+
+.time {
+  font-size: 0.9rem;
+  color: var(--secondary);
+}
+
+/*Social Links*/
+.social-nav {
+  text-align: center;
+}
+
+.social-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.social-links a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.social-links a:hover,
+.social-links a:focus {
+  color: var(--secondary);
+  text-decoration: underline;
+  outline: none;
+}
+
+/*Extra Info (Hobbies/Dislikes)*/
+.extra-info {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.extra-info section {
+  background: #f9f9f9;
+  border-radius: var(--radius);
+  border-width: 1px;
+  border-style: dashed;
+  border-color: #3f0f40;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.extra-info h3 {
+  border-bottom: 2px solid var(--secondary);
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  color:#3f0f40;
+}
+
+.extra-info ul {
+  list-style: disc;
+  margin-left: 1.5rem;
+  line-height: 1.6;
+  color:#000000;
+}
+
+/*RESPONSIVENESS*/
+
+/* Tablet (≥600px) */
+@media (min-width: 600px) {
+  .profile-card {
+    padding: 2.5rem;
+  }
+
+  .profile-header {
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    justify-content: flex-start;
+    gap: 2rem;
+  }
+
+  .avatar-container img {
+    width: 130px;
+    height: 130px;
+  }
+
+  .user-info {
+    flex: 1;
+  }
+
+  .social-links {
+    justify-content: flex-start;
+  }
+
+  .extra-info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop (≥1024px) */
+@media (min-width: 1024px) {
+  .profile-card {
+    flex-direction: column;
+    padding: 3rem;
+    max-width: 950px;
+  }
+
+  .profile-header {
+    gap: 2.5rem;
+  }
+
+  .user-info h2 {
+    font-size: 1.8rem;
+  }
+
+  .bio {
+    font-size: 1rem;
+  }
+
+  .extra-info {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .extra-info section {
+    padding: 1.5rem;
+  }
+}
+
+/*The CSS FOR ABOUT AND CONTACT PAGE*/
+
+.contact, .about {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.about h2, p, ul{
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+.navbar a {
+  color: #3f0f40;
+  text-decoration: none;
+  font-weight: 500;
+}
+.navbar a.active {
+  text-decoration: underline;
+  color:#3f0f40;
+}
+
+.about {
+  max-width: 700px;
+  margin: auto;
+  padding: 1.5rem;
+}
+
+/*CONTACT FORM STYLES*/
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 900px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  padding: 0.75rem;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.formfield{color:#ffffff;}
+
+button {
+  background: linear-gradient(
+    -30deg,
+    #ffffff 60%,
+    #ba6bbc 80%,
+    #3f0f40 100%
+  );
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(63, 15, 64, 0.2);
+  transition: all 0.3s ease;
+  color: #3f0f40;
+  font-size: 16px;
+  font-weight: 800;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background: linear-gradient(
+    30deg,
+    #ffffff 40%,
+    #ba6bbc 70%,
+    #3f0f40 100%
+  );
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(63, 15, 64, 0.25);
+}
+
+.error {
+  color: red;
+  font-size: 0.875rem;
+}
+
+.success {
+  color: #ffffff;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+/* Responsive Layout */
+@media (min-width: 1024px) {
+  .contact {
+    padding: 2.5rem;
+}
+}
+
+@media (max-width: 768px) {
+  .contact {
+    font-size: 1.7em;
+  }
+  
+  .contact nav {
+    font-size: 0.9em;
+    padding: 10px;
+  }
+  
+  input, textarea, button {
+    font-size: 0.95em;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact h1 {
+    font-size: 1.5em;
+  }
+  
+  .contact nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .contact nav a {
+    display: block;
+  }
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .aboutme {
+    padding: 1rem;
+  }
+  }
+

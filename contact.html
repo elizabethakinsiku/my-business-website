@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with Elizabeth Akinsiku - Web Designer and Frontend Developer" />
+  <title>Contact Me | Elizabeth Akinsiku</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="contact-page">
+  <!-- Navigation -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-brand">
+      <span><a href="index.html" class="brand-text">EA</a></span>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span class="hamburger"></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Contact Hero -->
+  <section class="contact-hero">
+    <div class="container">
+      <div class="contact-hero-content">
+        <h1>Get in Touch</h1>
+        <p class="lead">Have a project in mind? Let's create something amazing together.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Contact Section -->
+  <main class="contact-content">
+    <div class="container">
+      <div class="contact-wrapper">
+        <!-- Contact Information -->
+        <div class="contact-info">
+          <div class="info-card">
+            <h2>Let's Connect</h2>
+            <p>I'm always excited to collaborate on new projects, discuss design ideas, or just have a chat about technology and creativity.</p>
+            
+            <div class="info-items">
+              <div class="info-item">
+                <span class="info-icon">&#9993;</span>
+                <div class="info-text">
+                  <h3>Email</h3>
+                  <a href="mailto:ellizarconsult@email.com">elizabethakinsiku@email.com</a>
+                </div>
+              </div>
+              <div class="info-item">
+                <span class="info-icon">&#128205;</span>
+                <div class="info-text">
+                  <h3>Location</h3>
+                  <p>Available for remote work worldwide</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <span class="info-icon">&#128197;</span>
+                <div class="info-text">
+                  <h3>Availability</h3>
+                  <p>Open to new opportunities</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-connect">
+              <h3>Follow Me</h3>
+              <div class="social-icons">
+                <a href="https://x.com/ellizarconsult" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                  <span>&#120143;</span>
+                </a>
+                <a href="https://www.linkedin.com/in/elizabeth-akinsiku/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                  <span>&#128279;</span>
+                </a>
+                <a href="https://github.com/elizabethakinsiku" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <span>&#128025;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper">
+          <div class="form-card" data-testid="test-contact-page">
+            <h2>Send a Message</h2>
+            <form action="https://formspree.io/f/meeegwww"
+  method="POST" id="contactForm" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name">Full Name <span class="required">*</span></label>
+                <input 
+                  type="text" 
+                  id="name" 
+                  name="name"
+                  data-testid="test-contact-name"
+                  aria-describedby="error-name"
+                  required
+                  placeholder="Enter your full name"
+                >
+                <p id="error-name" data-testid="test-contact-error-name" class="error-message" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input 
+                  type="email" 
+                  id="email" 
+                  name="email"
+                  data-testid="test-contact-email"
+                  aria-describedby="error-email"
+                  required
+                  placeholder="Enter your email address"
+                >
+                <p id="error-email" data-testid="test-contact-error-email" class="error-message" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject <span class="required">*</span></label>
+                <input 
+                  type="text" 
+                  id="subject" 
+                  name="subject"
+                  data-testid="test-contact-subject"
+                  aria-describedby="error-subject"
+                  required
+                  placeholder="What is this message about?"
+                >
+                <p id="error-subject" data-testid="test-contact-error-subject" class="error-message" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span class="required">*</span></label>
+                <textarea 
+                  id="message" 
+                  name="message"
+                  rows="5"
+                  data-testid="test-contact-message"
+                  aria-describedby="error-message"
+                  required
+                  placeholder="Tell me about your project, ideas, or just say hello..."
+                ></textarea>
+                <p id="error-message" data-testid="test-contact-error-message" class="error-message" aria-live="polite"></p>
+              </div>
+
+              <button 
+                type="submit" 
+                class="btn btn-primary btn-submit"
+                data-testid="test-contact-submit"
+              >
+                <span class="btn-text">Send Message</span>
+                <span class="btn-icon">&#10148;</span>
+              </button>
+            </form>
+
+            <div class="success-message" id="successMsg" data-testid="test-contact-success" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>What services do you offer?</h3>
+          <p>I specialize in web design, frontend development, and creating responsive, accessible websites and web applications.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Are you available for freelance work?</h3>
+          <p>Yes! I'm always open to discussing new projects and collaboration opportunities.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What is your typical project timeline?</h3>
+          <p>Project timelines vary depending on scope and complexity. I'll provide a detailed timeline after discussing your specific needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="brand-text">EA</span>
+          <p>Web Designer & Developer</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="footer-social">
+          <a href="https://x.com/ellizarconsult" target="_blank" rel="noopener noreferrer" aria-label="Twitter">&#120143;</a>
+          <a href="https://www.linkedin.com/in/elizabeth-akinsiku/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">&#128279;</a>
+          <a href="https://github.com/elizabethakinsiku" target="_blank" rel="noopener noreferrer" aria-label="GitHub">&#128025;</a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2024 Elizabeth Akinsiku. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="formvalidation.js"></script>
+</body>
+</html>
